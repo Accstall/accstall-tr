@@ -20,7 +20,7 @@ Accstall, sosyal medya hesaplarını güvenle satın alabileceğiniz güvenilir 
 - **Doğrulanmış Kalite** — Her hesap satışa çıkmadan önce test edilir ve doğrulanır
 - **Çoklu Platform** — Instagram, Facebook, X (Twitter), TikTok, Reddit, Twitch, Discord
 - **Hesap Türleri** — Softreg (fresh), Yaşlandırılmış (aged), PVA (telefon doğrulamalı), Takipçili hesaplar
-- **Güvenli Ödeme** — Kripto para (Cryptomus) ve site bakiyesi ile ödeme
+- **Güvenli Ödeme** — Kripto para (NOWPayments) ve site bakiyesi ile ödeme
 - **7/24 Destek** — Ticket sistemi ve canlı sohbet ile destek ekibi
 - **Çok Dilli** — Tam Türkçe ve İngilizce dil desteği
 
@@ -76,3 +76,4 @@ Accstall, sosyal medya hesaplarını güvenle satın alabileceğiniz güvenilir 
 ---
 
 <sub>© 2026 Accstall. Tüm hakları saklıdır. Accstall bağımsız bir dijital pazar yeridir ve Instagram, Facebook, Meta, X Corp, TikTok, ByteDance, Reddit, Twitch, Amazon veya Discord ile herhangi bir bağlantısı yoktur.</sub>
+
